@@ -1,0 +1,23 @@
+// Pregunta 2: Manejo de Errores (División)
+import java.util.Scanner;
+
+public class Division {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        try {
+            System.out.print("Ingrese el primer número entero: ");
+            int num1 = sc.nextInt();
+
+            System.out.print("Ingrese el segundo número entero: ");
+            int num2 = sc.nextInt();
+
+            int resultado = num1 / num2;
+            System.out.println("Resultado: " + resultado);
+        } catch (ArithmeticException e) {
+            System.out.println("Error: división entre cero no permitida.");
+        }
+
+        sc.close();
+    }
+}
